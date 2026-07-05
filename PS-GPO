@@ -1,0 +1,12 @@
+Get-GPO -All
+Get-GPO -All | Select DisplayName,GpoStatus
+Get-GPInheritance -Target "DC=<Domain Name>,DC=<Domain Top Level>"
+Get-GPInheritance -Target "OU=Servers,DC=<Domain Name>,DC=<Domain Top Level>"
+Get-GPOReport -Name "Default Domain Policy" -ReportType Html -Path C:\DDP.html
+Get-GPOReport -Name "Default Domain Policy" -ReportType XML -Path C:\DDP.xml
+Get-GPO -Name "Default Domain Policy"
+Get-GPO -All | Select DisplayName,Id
+Get-GPO -All | Select DisplayName,WmiFilter
+Get-GPPermission -Name "Default Domain Policy" -All
+Get-GPO -All | Select DisplayName,GpoStatus
+Backup-GPO -All -Path C:\GPOBackup
