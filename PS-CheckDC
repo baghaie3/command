@@ -1,0 +1,3 @@
+Get-HotFix | Sort InstalledOn -Descending
+Get-Service | Where-Object {$_.Status -eq "Running"} | Sort DisplayName
+Get-WindowsFeature | Where-Object {$_.InstallState -eq "Installed"}
