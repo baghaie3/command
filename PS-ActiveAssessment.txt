@@ -1,0 +1,6 @@
+(Get-ADUser -Filter *).Count
+(Get-ADComputer -Filter *).Count
+(Get-ADGroup -Filter *).Count
+Get-ADGroupMember "Domain Admins"
+Get-ADGroupMember "Enterprise Admins"
+Get-ADGroupMember "Administrators"
